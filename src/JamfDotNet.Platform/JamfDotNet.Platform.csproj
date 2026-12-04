@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFrameworks>net8.0;net10.0</TargetFrameworks>
+    <TargetFrameworks>net10.0;net11.0</TargetFrameworks>
     <RootNamespace>JamfDotNet.Platform</RootNamespace>
     <AssemblyName>JamfDotNet.Platform</AssemblyName>
     <Description>Strongly typed .NET client for the Jamf Platform API Gateway.</Description>

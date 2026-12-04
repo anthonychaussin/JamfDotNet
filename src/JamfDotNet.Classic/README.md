@@ -27,6 +27,6 @@ await classic.CreateBuildingAsync("HQ", city: "Cupertino");
 - Full Classic surface is available via `client.Api…`.
 - Optional `RemapKiotaExceptions` remaps Kiota `ApiException` to `JamfApiException`.
 - XML helpers: `JamfClassicXml` + `CreateCategoryAsync` / `CreateBuildingAsync` (and updates). Prefer Jamf Pro when an equivalent exists.
-- Targets `net8.0` and `net10.0` in one NuGet package.
+- Targets `net10.0` and `net11.0` in one NuGet package.
 
 See the [repository README](https://github.com/anthonychaussin/JamfDotNet).

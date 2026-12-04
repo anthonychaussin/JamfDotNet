@@ -40,6 +40,6 @@ await foreach (var deployment in platform.EnumerateAppInstallerDeploymentsAsync(
 - DX helpers: `EnumerateDevicesAsync`, `EnumerateDeviceGroupsAsync`, `EnumerateBlueprintsAsync`, `EnumerateBenchmarkDevicesAsync` (requires `ruleId`), `EnumerateBenchmarkRulesAsync`, `EnumerateAppInstallerDeploymentsAsync`, `EnumerateDeclarationDevicesAsync`.
 - Device actions: `RestartDeviceAsync`, `ShutDownDeviceAsync`, `EraseDeviceAsync`, `CheckInDeviceAsync`.
 - Optional `RemapKiotaExceptions` remaps Kiota `ApiException` to `JamfApiException`.
-- Targets `net8.0` and `net10.0` in one NuGet package.
+- Targets `net10.0` and `net11.0` in one NuGet package.
 
 See the [repository README](https://github.com/anthonychaussin/JamfDotNet).

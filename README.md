@@ -2,7 +2,7 @@
 
 Developer-friendly .NET libraries for Jamf APIs.
 
-Each packable project targets **`net8.0` and `net10.0`** in a single NuGet package (`lib/net8.0` + `lib/net10.0`), includes XML documentation for IntelliSense, and ships a package-specific README.
+Each packable project targets **`net10.0` and `net11.0`** in a single NuGet package (`lib/net10.0` + `lib/net11.0`), includes XML documentation for IntelliSense, and ships a package-specific README.
 
 | | Package | Description |
 |---|---------|-------------|
@@ -27,7 +27,7 @@ Each packable project targets **`net8.0` and `net10.0`** in a single NuGet packa
 
 ## Requirements
 
-- .NET 8.0 or .NET 10.0
+- .NET 10.0 or .NET 11.0
 
 ## Quick start (Jamf Pro + OAuth2)
 

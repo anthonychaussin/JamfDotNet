@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.3.0] - 2026-12-04
+
+### Changed
+- Multi-target all packages and tests for **`net10.0` and `net11.0`** (`lib/net10.0` + `lib/net11.0`).
+- Drop **`net8.0`** (end of support 2026-11-10) so packages can take `Microsoft.Extensions.*` **11.0.0**.
+- Add explicit `Microsoft.Extensions.Options.ConfigurationExtensions` for resilience options binding.
+- CI and NuGet publish workflows install the .NET 10 and .NET 11 SDKs.
+
 ## [1.2.0] - 2026-09-27
 
 Developer-experience and production hardening across all packages: pagination façades, richer errors/resilience, Protect CRUD, Platform device actions, diagnostics, and maintainability polish.
